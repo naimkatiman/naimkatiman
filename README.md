@@ -40,6 +40,14 @@
 
 ---
 
+## Book a $149 chatbot audit
+
+I’ll test up to 10 questions on one chatbot and check its answers against your source material. In three days, you’ll get a scorecard of wrong answers, citation problems, and gaps, plus a prioritized list of fixes.
+
+[Book the $149 chatbot audit on Upwork](https://www.upwork.com/services/product/development-it-an-audit-of-your-ai-chatbots-answers-and-citations-2121133462137526737)
+
+---
+
 ## `whoami`
 
 <img src="https://media.giphy.com/media/LmBsnpDCuturMhtLfw/giphy.gif" width="240" align="right" alt="Typing Chaos GIF" />
