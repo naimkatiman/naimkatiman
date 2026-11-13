@@ -13,7 +13,7 @@
 <a href="https://www.linkedin.com/in/naimkatiman">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
-<a href="https://naimkatiman.org">
+<a href="https://www.naimkatiman.com">
   <img src="https://img.shields.io/badge/Website-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Website"/>
 </a>
 <a href="mailto:naimkatiman@gmail.com">
@@ -110,7 +110,7 @@ I told him that's a feature, not a bug. He didn't laugh.
 
 Live flagship for trader onboarding, community workflows, rewards, contests, and production operations.
 
-[Product case study](https://naimkatiman.org/projects/goldtraders-portal/) · [Open the live bot](https://t.me/GoldTradersCommunityBot)
+[Product case study](https://www.naimkatiman.com/projects/goldtraders-portal/) · [Open the live bot](https://t.me/GoldTradersCommunityBot)
 
 </td>
 <td align="center" width="50%">
@@ -159,6 +159,8 @@ I support development with [BizJaya](https://bizjaya.com/) across [FinQuest](htt
 
 ## `current_public_work`
 
+[Browse the full project portfolio](https://www.naimkatiman.com/#work).
+
 ### Developer tools
 
 | Work | Status | What it does |
@@ -173,6 +175,8 @@ I support development with [BizJaya](https://bizjaya.com/) across [FinQuest](htt
 | Work | Status | What it does |
 |------|--------|--------------|
 | [Trading Hub](https://trading-hub-bot.com/) | Deployed Telegram Mini App | Brings market context, charts, research tools and community workflows together. |
+| [DrawCircle](https://drawcircle.io/) | Live web app and Telegram pilot | Interactive picker, browser saves, and group draw workflows. |
+| [Hadis Dirayah](https://hadisdirayah.com/) | Live | Trilingual library connecting primary texts, commentary, and recorded lessons. |
 | [R Connect](https://rconnect--demo.expo.app/demo) | Public read-only demo | A bilingual member experience for knowledge, events and related member journeys. |
 | [Qur'an Tadabbur](https://qurantadabbur.com/) | Online | Guided Qur'an reflection and personal study, with saved reflections. |
 | [MosRev](https://mosrev.com/) | MVP | A Malay-language site for discovering mosque spaces, classes and services. |
