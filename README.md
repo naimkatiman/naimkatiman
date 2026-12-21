@@ -68,7 +68,7 @@ Free tools that show the real number behind a trading claim. Each one starts wit
 | [**TradeClaw**](https://github.com/naimkatiman/tradeclaw) | Audit a Telegram signal channel before you pay for it: as-posted results against what a follower really gets, after costs. | `node packages/signal-audit/bin/audit.mjs --demo` |
 | [**TradingRail**](https://github.com/naimkatiman/tradingrail) | Check whether a signal feed still makes money after spread, slippage and delay. Also a CI gate and an MCP server for AI trading agents. | `npx -y github:naimkatiman/tradingrail audit --demo XAUUSD` |
 | [**Holy Grail**](https://github.com/naimkatiman/holygrail) | Replay published signals at the price you could actually act on, in your browser, with no login. | `npm start` |
-| **Mini Hedge Fund** | Find out whether a simple strategy beats buy-and-hold on today's live prices, with paper money. | Coming soon |
+| [**Mini Hedge Fund**](https://github.com/naimkatiman/mini-hedge-fund) | Find out whether a simple strategy beats buy-and-hold on today's live prices, with paper money. | `python3 fund.py` |
 
 All five on one page: [naimkatiman.github.io/trading](https://naimkatiman.github.io/trading/)
 
