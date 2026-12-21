@@ -58,12 +58,30 @@ My work spans live products, research environments and prototypes. Some are buil
 
 ---
 
+## `open_source_trading_lab`
+
+Free tools that show the real number behind a trading claim. Each one starts with one command, with no API key or account.
+
+| Tool | The one job | Start it |
+|------|-------------|----------|
+| [**Mini Bloomberg**](https://github.com/naimkatiman/mini-bloomberg) | See the whole market at a glance: a 3D market map, yield curve, world sessions and Bursa Malaysia, typed like a terminal. [Try the demo](https://naimkatiman.github.io/mini-bloomberg/) | `npx github:naimkatiman/mini-bloomberg` |
+| [**TradeClaw**](https://github.com/naimkatiman/tradeclaw) | Audit a Telegram signal channel before you pay for it: as-posted results against what a follower really gets, after costs. | `node packages/signal-audit/bin/audit.mjs --demo` |
+| [**TradingRail**](https://github.com/naimkatiman/tradingrail) | Check whether a signal feed still makes money after spread, slippage and delay. Also a CI gate and an MCP server for AI trading agents. | `npx -y github:naimkatiman/tradingrail audit --demo XAUUSD` |
+| [**Holy Grail**](https://github.com/naimkatiman/holygrail) | Replay published signals at the price you could actually act on, in your browser, with no login. | `npm start` |
+| **Mini Hedge Fund** | Find out whether a simple strategy beats buy-and-hold on today's live prices, with paper money. | Coming soon |
+
+All five on one page: [naimkatiman.github.io/trading](https://naimkatiman.github.io/trading/)
+
+<sub>Research and education tools. Results are modeled, not broker fills, and nothing here is financial advice.</sub>
+
+---
+
 ## `current_obsession`
 
 - Building **multiple products simultaneously** because apparently one existential crisis per project isn't enough
 - Running on **Hermes Agent + Claude Code** — my AI co-founder who never argues about equity splits
 - Operating **[GoldTraders](https://t.me/GoldTradersCommunityBot)** and **[Robo Multi-Persona RAG](https://t.me/RbfxSupportBot)** as the two live flagships
-- Running **[TradeClaw](https://tradeclaw.win)** in Research mode
+- Building an **[open source trading lab](#open_source_trading_lab)**: five free tools that show the real number behind a trading claim
 - Pushing **AI-assisted development** past what most people think is legal
 
 > **My actual workflow:** tell Claude what to build → argue with Claude about the implementation → ask Codex “Claude is making this plan, help me roast it” → Codex roasts it → I go back to Claude smugly → Claude calmly explains why Codex is wrong → Claude was right → ship it → repeat
@@ -139,7 +157,7 @@ Live flagship AI support system combining multiple personas, RAG, bge-m3 embeddi
 
 ### [TradeClaw](https://tradeclaw.win)
 
-**Open-source research mode.** An active environment for testing AI-assisted market research and trading-signal workflows.
+Signal-channel audits and a public, cost-adjusted research record. See the [trading lab](#open_source_trading_lab).
 
 ### [stox.my](https://stox.my)
 
